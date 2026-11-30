@@ -8,6 +8,7 @@ I started in RPA, automating work people did by hand and collecting ERP data wit
 
 ## Projects
 
+- **[seoul-realty-metrics-agent](https://github.com/junhyun-dev/seoul-realty-metrics-agent)**: 13 metrics for 112,480 Seoul housing trades, defined once in a dbt/MetricFlow semantic layer, and an MCP agent that answers either through those metrics or by writing SQL on the same tables. On a held-out test of 35 questions run three times, the metric path got all 72 answerable runs right and the SQL path 69 (it counted reported trades differently from the definition). Both still guess on ambiguous questions instead of asking back.
 - **[minidelta](https://github.com/junhyun-dev/minidelta)**: Delta Lake reads, appends and partition-pruned counts in about 1,000 lines of Python, built in four iterations. It ends at 1,229 expected results (Delta's acceptance tests, Spark-written tables and my own contract tests), all passing.
 
 ## Competitions (2026)
