@@ -16,7 +16,7 @@ I started in RPA, automating work people did by hand and collecting ERP data wit
 - Stanford Predictive AI Evaluation Competition: my report on predicting which benchmark items an AI model will solve was accepted at the NeurIPS 2026 PAIEC workshop, with a poster.
 - [Lexsi AI Safety and Alignment Hackathon](https://github.com/junhyun-dev/tiny-aya-korean-safety-steering), top 25% of 369 teams in stage one: on the same 255 harmful requests, a small multilingual model gives the requested content about as often in Korean as in English, but warns where it would refuse in English.
 - [SimulacraBench](https://github.com/junhyun-dev/simulacrabench) (NeurIPS 2026 competition): code and report source for my final submission, which predicts survey answer shares with a tabular foundation model used in context.
-- [Swarm Alignment Hackathon](https://github.com/junhyun-dev/agent-attribution-gaps) (Apart Research): in my own repository, used for 38 days by 1,576 coding-agent sessions and runs (7,986 commits), how far the logs they already write show which agent changed what.
+- Swarm Alignment Hackathon (Apart Research): top 25% of 437 projects. The project stays unpublished until the organizer's review is finished.
 
 ## Open source
 
